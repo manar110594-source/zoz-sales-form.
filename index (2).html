@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تقديم وظيفة مندوب مبيعات ميداني (Outdoor Sales) - شركة ZOZ</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #f8f6f8;
+      color: #1e293b;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Top Brand Header -->
+  <header class="bg-[#4b0e38] text-white border-b border-[#360827] shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="flex items-center gap-3.5">
+          <div class="w-12 h-12 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center shrink-0">
+            <span class="text-lg font-extrabold tracking-wide text-white">ZOZ</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-2.5 flex-wrap">
+              <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">شركة ZOZ</h1>
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full bg-white/15 text-pink-100 border border-white/20">
+                <span class="w-2 h-2 rounded-full bg-emerald-300"></span>
+                التقديم متاح الآن
+              </span>
+            </div>
+            <p class="text-sm text-pink-100/90 mt-1">
+              استمارة التقديم لوظيفة مندوب مبيعات ميداني (Outdoor Sales)
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-[#380829] border border-white/15 rounded-xl px-4 py-2.5 text-center sm:text-left shrink-0">
+          <div class="text-[11px] font-bold text-pink-200/80">المناطق المطلوبة</div>
+          <div class="text-sm font-extrabold text-white mt-0.5">القاهرة والجيزة</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-8 space-y-6">
+
+    <!-- Main Form Card -->
+    <section id="formCard" class="bg-white rounded-2xl shadow-sm border border-[#e5d5e0] overflow-hidden">
+      <!-- Card Section Title Bar -->
+      <div class="bg-[#fdf9fb] border-b border-[#ead9e4] px-6 py-4">
+        <h2 class="text-lg sm:text-xl font-extrabold text-[#4b0e38]">بيانات المتقدم</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+          يرجى ملء جميع الحقول المطلوبة بدقة ليتم التواصل معك لتحديد موعد المقابلة.
+        </p>
+      </div>
+
+      <form id="applicationForm" class="p-6 sm:p-8 space-y-6">
+        <!-- الاسم بالكامل -->
+        <div>
+          <label for="name" class="block text-sm font-bold text-slate-800 mb-2">
+            الاسم بالكامل <span class="text-rose-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="مثال: أحمد محمد علي"
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+          />
+        </div>
+
+        <!-- السن ورقم الموبايل -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <div class="md:col-span-4">
+            <label for="age" class="block text-sm font-bold text-slate-800 mb-2">
+              السن <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="number"
+              id="age"
+              name="age"
+              required
+              min="18"
+              max="60"
+              placeholder="مثال: 25"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+            />
+          </div>
+
+          <div class="md:col-span-8">
+            <label for="phone" class="block text-sm font-bold text-slate-800 mb-2">
+              رقم الموبايل (واتساب) <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              required
+              pattern="[0-9+\s-]{10,15}"
+              placeholder="01xxxxxxxxx"
+              dir="ltr"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 text-left focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+            />
+          </div>
+        </div>
+
+        <!-- المؤهل الدراسي والمنطقة المطلوبة للعمل -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+          <div class="md:col-span-5">
+            <label for="qualification" class="block text-sm font-bold text-slate-800 mb-2">
+              المؤهل الدراسي <span class="text-rose-600">*</span>
+            </label>
+            <input
+              type="text"
+              id="qualification"
+              name="qualification"
+              required
+              placeholder="مثال: بكالوريوس تجارة / طالب جامعي"
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+            />
+          </div>
+
+          <div class="md:col-span-7">
+            <label for="zone" class="block text-sm font-bold text-slate-800 mb-2">
+              المنطقة المطلوبة للعمل <span class="text-rose-600">*</span>
+            </label>
+            <select
+              id="zone"
+              name="zone"
+              required
+              class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+            >
+              <option value="">اختر المنطقة...</option>
+              <option value="مصر الجديدة">مصر الجديدة</option>
+              <option value="مدينة نصر">مدينة نصر</option>
+              <option value="السادس من أكتوبر">السادس من أكتوبر</option>
+              <option value="المعادي">المعادي</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- العنوان بالتفصيل -->
+        <div>
+          <label for="address" class="block text-sm font-bold text-slate-800 mb-2">
+            العنوان بالتفصيل <span class="text-rose-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="address"
+            name="address"
+            required
+            placeholder="الحي، الشارع، أقرب معلم"
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+          />
+        </div>
+
+        <!-- الخبرات السابقة في المبيعات -->
+        <div>
+          <label for="experience" class="block text-sm font-bold text-slate-800 mb-2">
+            الخبرات السابقة في المبيعات <span class="text-rose-600">*</span>
+          </label>
+          <textarea
+            id="experience"
+            name="experience"
+            rows="3"
+            required
+            placeholder="اذكر مجالات العمل السابقة، مدة الخبرة، أو اكتب (لا يوجد) إذا كنت حديث التخرج..."
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+          ></textarea>
+        </div>
+
+        <!-- عرفت عنا إزاي؟ -->
+        <div class="pt-2 border-t border-slate-100">
+          <label for="source" class="block text-sm font-bold text-slate-800 mb-2">
+            عرفت عنا إزاي؟ <span class="text-rose-600">*</span>
+          </label>
+          <select
+            id="source"
+            name="source"
+            required
+            class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-slate-800 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+          >
+            <option value="">اختر مصدر معرفتك بالوظيفة...</option>
+            <option value="فيسبوك">فيسبوك</option>
+            <option value="واتساب">واتساب</option>
+            <option value="تليجرام">تليجرام</option>
+            <option value="لينكدإن">لينكدإن</option>
+            <option value="ترشيح / إحالة">ترشيح / إحالة</option>
+            <option value="أخرى">أخرى</option>
+          </select>
+        </div>
+
+        <!-- حقل التفاصيل الديناميكي (يظهر عند اختيار المصدر مثل فيسبوك) -->
+        <div id="dynamicSourceContainer" class="hidden bg-[#fdf7fb] border border-[#d9b8cf] rounded-xl p-4 space-y-2">
+          <label id="dynamicSourceLabel" for="groupName" class="block text-sm font-bold text-[#4b0e38]">
+            اسم الجروب / التفاصيل <span class="text-rose-600">*</span>
+          </label>
+          <input
+            type="text"
+            id="groupName"
+            name="groupName"
+            placeholder="مثال: جروب وظائف مبيعات القاهرة..."
+            class="w-full px-4 py-3 rounded-xl border border-[#c792b8] bg-white text-slate-800 placeholder:text-slate-400 focus:border-[#5c1446] focus:ring-2 focus:ring-[#5c1446]/15 outline-none transition"
+          />
+        </div>
+
+        <!-- زر إرسال الطلب -->
+        <button
+          type="submit"
+          id="submitBtn"
+          class="w-full bg-[#4b0e38] hover:bg-[#380829] text-white font-extrabold py-3.5 px-6 rounded-xl shadow-sm transition flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <span>إرسال الطلب</span>
+          <span aria-hidden="true">✈</span>
+        </button>
+      </form>
+    </section>
+
+    <!-- Success Card -->
+    <section id="successCard" class="hidden bg-white rounded-2xl shadow-sm border border-[#d9b8cf] p-8 text-center">
+      <div class="w-16 h-16 rounded-full bg-[#fdf7fb] border border-[#d9b8cf] text-[#4b0e38] flex items-center justify-center mx-auto mb-4 text-3xl font-extrabold">
+        ✓
+      </div>
+      <h2 class="text-2xl font-extrabold text-[#4b0e38]">تم إرسال طلبك بنجاح!</h2>
+      <p class="text-slate-600 mt-2 max-w-xl mx-auto">
+        شكراً لتقديمك في شركة ZOZ. تم تسجيل بياناتك في سجل المرشحين وسيقوم فريق الموارد البشرية بالتواصل معك عبر الواتساب قريباً.
+      </p>
+      <button
+        type="button"
+        onclick="resetForm()"
+        class="mt-6 bg-[#4b0e38] hover:bg-[#380829] text-white font-bold py-2.5 px-6 rounded-xl transition cursor-pointer"
+      >
+        تقديم طلب آخر
+      </button>
+    </section>
+
+    <!-- HR Connection Settings Card -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+      <button
+        type="button"
+        onclick="toggleHrSettings()"
+        class="w-full px-6 py-4 flex items-center justify-between text-right hover:bg-slate-50 transition cursor-pointer"
+      >
+        <div class="flex items-center gap-2 text-sm font-extrabold text-slate-700">
+          <span>⚙</span>
+          <span>إعدادات الربط (خاص بمسؤول الموارد البشرية HR)</span>
+        </div>
+        <span id="hrArrow" class="text-xs text-slate-500">▲</span>
+      </button>
+
+      <div id="hrSettingsPanel" class="px-6 pb-6 pt-2 border-t border-slate-100 space-y-3">
+        <p class="text-xs text-slate-500 leading-relaxed">
+          لربط هذه الاستمارة مباشرة بملف Google Sheets الخاص بك، ضعي رابط Google Apps Script Web App URL هنا. في حال تركه فارغاً، ستعمل الاستمارة بالرابط الافتراضي المعتمد.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <button
+            type="button"
+            onclick="saveWebAppUrl()"
+            class="bg-[#4b0e38] hover:bg-[#380829] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition shrink-0 cursor-pointer"
+          >
+            حفظ الرابط
+          </button>
+          <input
+            type="url"
+            id="webAppUrl"
+            dir="ltr"
+            class="flex-grow px-3.5 py-2.5 text-xs rounded-xl border border-slate-300 bg-white text-slate-700 text-left focus:border-[#5c1446] outline-none"
+          />
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const sourceSelect = document.getElementById('source');
+    const dynamicContainer = document.getElementById('dynamicSourceContainer');
+    const dynamicLabel = document.getElementById('dynamicSourceLabel');
+    const groupNameInput = document.getElementById('groupName');
+    const form = document.getElementById('applicationForm');
+    const formCard = document.getElementById('formCard');
+    const successCard = document.getElementById('successCard');
+    const webAppUrlInput = document.getElementById('webAppUrl');
+    const submitBtn = document.getElementById('submitBtn');
+
+    const DEFAULT_WEBAPP_URL = 'https://script.google.com/macros/s/AKfycbwsMAW653lMDxyoQF4sfW4UUNHfjPK0YH3DRr_bXHwAEWYsa2S_vF8jMzMODNJdXupZ/exec';
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedUrl = localStorage.getItem('zoz_hr_webapp_url') || DEFAULT_WEBAPP_URL;
+      webAppUrlInput.value = savedUrl;
+    });
+
+    sourceSelect.addEventListener('change', function () {
+      const selected = this.value;
+      if (!selected) {
+        dynamicContainer.classList.add('hidden');
+        groupNameInput.removeAttribute('required');
+        groupNameInput.value = '';
+        return;
+      }
+
+      let labelText = '';
+      let placeholderText = '';
+
+      switch (selected) {
+        case 'فيسبوك':
+          labelText = 'ما اسم جروب الفيسبوك الذي رأيت الإعلان فيه؟';
+          placeholderText = 'مثال: جروب وظائف مبيعات القاهرة...';
+          break;
+        case 'واتساب':
+          labelText = 'ما اسم جروب الواتساب؟';
+          placeholderText = 'مثال: جروب وظائف مصر اليوم...';
+          break;
+        case 'تليجرام':
+          labelText = 'ما اسم قناة أو جروب التليجرام؟';
+          placeholderText = 'مثال: قناة وظائف أوت دور...';
+          break;
+        case 'ترشيح / إحالة':
+          labelText = 'من الذي رشحك للوظيفة؟';
+          placeholderText = 'اكتب اسم الشخص الذي رشحك...';
+          break;
+        default:
+          labelText = 'تفاصيل إضافية عن المصدر';
+          placeholderText = 'اكتب اسم الصفحة أو الحساب أو تفاصيل المصدر...';
+          break;
+      }
+
+      dynamicLabel.innerHTML = `${labelText} <span class="text-rose-600">*</span>`;
+      groupNameInput.placeholder = placeholderText;
+      groupNameInput.setAttribute('required', 'true');
+      dynamicContainer.classList.remove('hidden');
+    });
+
+    function toggleHrSettings() {
+      const panel = document.getElementById('hrSettingsPanel');
+      const arrow = document.getElementById('hrArrow');
+      panel.classList.toggle('hidden');
+      arrow.textContent = panel.classList.contains('hidden') ? '▼' : '▲';
+    }
+
+    function saveWebAppUrl() {
+      const url = webAppUrlInput.value.trim();
+      if (url) {
+        localStorage.setItem('zoz_hr_webapp_url', url);
+        alert('تم حفظ رابط الربط بنجاح.');
+      }
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const targetUrl = webAppUrlInput.value.trim() || DEFAULT_WEBAPP_URL;
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>جاري إرسال الطلب...</span>';
+
+      const payload = {
+        name: document.getElementById('name').value.trim(),
+        phone: document.getElementById('phone').value.trim(),
+        zone: document.getElementById('zone').value,
+        source: document.getElementById('source').value,
+        groupDetails: document.getElementById('groupName').value.trim(),
+        experience: document.getElementById('experience').value.trim(),
+        age: document.getElementById('age').value.trim(),
+        qualification: document.getElementById('qualification').value.trim(),
+        address: document.getElementById('address').value.trim(),
+        status: 'لم يتم التواصل',
+        whatsappContacted: 'لم يتم التواصل'
+      };
+
+      try {
+        await fetch(targetUrl, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+
+        formCard.classList.add('hidden');
+        successCard.classList.remove('hidden');
+      } catch (err) {
+        alert('حدث خطأ أثناء الإرسال، يرجى المحاولة مرة أخرى.');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>إرسال الطلب</span><span aria-hidden="true">✈</span>';
+      }
+    });
+
+    function resetForm() {
+      form.reset();
+      dynamicContainer.classList.add('hidden');
+      groupNameInput.removeAttribute('required');
+      successCard.classList.add('hidden');
+      formCard.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
